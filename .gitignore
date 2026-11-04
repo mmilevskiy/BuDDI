@@ -1,0 +1,25 @@
+# BuDDI run folders (results, logs, frozen configs)
+runs/
+
+# Site-specific SLURM options (may contain your email or account)
+site.conf
+
+# Images (keep data out of the repository)
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Allow the README example figure
+!docs/images/*

@@ -1,0 +1,8 @@
+# Copy to site.conf (same folder as Step02_run_BuDDI.sh) and edit. site.conf is not tracked by git.
+# Extra options added to every sbatch call made by Step02. CPUs, memory, time and partition are set in Step01.
+SITE_SBATCH_OPTS=(
+    # --mail-user=you@institute.org
+    # --mail-type=FAIL,END
+    # --account=your_project
+    # --qos=normal
+)

@@ -1,0 +1,10 @@
+# BuDDI environment (BuDDI 7.2.0) - package versions pinned in requirements.txt
+#   conda env create -f environment.yml && conda activate buddi
+name: buddi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt

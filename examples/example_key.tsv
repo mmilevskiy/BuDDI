@@ -1,0 +1,4 @@
+pixel_size_um	ID	genotype	age	group	pregnant
+2.61	101	WT	6wk	WT_6wk	no
+2.61	102	mutant	6wk	mutant_6wk	no
+2.14	103	WT	pregnant	WT_preg	yes
